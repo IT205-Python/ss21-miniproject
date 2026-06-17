@@ -1,0 +1,62 @@
+2026-06-16 11:12:25 - INFO - [Thành công]: Hệ thống Smart Energy Monitor khởi động
+2026-06-16 11:12:27 - DEBUG - Người dùng chọn chức năng: 1
+2026-06-16 11:12:27 - DEBUG - Đang hiển thị danh sách thiết bị
+2026-06-16 11:12:27 - INFO - [Thành công]: Đã hiển thị thành công danh sách thiết bị
+2026-06-16 11:12:31 - DEBUG - Người dùng chọn chức năng: 2
+2026-06-16 11:12:31 - INFO - Start updating electricity indices.
+2026-06-16 11:12:38 - INFO - Device 'M03' selected.
+2026-06-16 11:12:51 - INFO - Device 'M03' updated successfully | old_index=9000.00 | new_index=9020.00 | consumption=20.00
+2026-06-16 11:12:55 - DEBUG - Người dùng chọn chức năng: 1
+2026-06-16 11:12:55 - DEBUG - Đang hiển thị danh sách thiết bị
+2026-06-16 11:12:55 - INFO - [Thành công]: Đã hiển thị thành công danh sách thiết bị
+2026-06-16 11:13:08 - DEBUG - Người dùng chọn chức năng: 2
+2026-06-16 11:13:08 - INFO - Start updating electricity indices.
+2026-06-16 11:13:12 - WARNING - ERR-E01 - Device 'M04' does not exist.
+2026-06-16 11:13:20 - WARNING - ERR-E01 - Device 'A' does not exist.
+2026-06-16 11:13:46 - INFO - Device 'M03' selected.
+2026-06-16 11:13:50 - WARNING - ERR-E03 - Negative value: -20.00
+2026-06-16 11:13:56 - WARNING - ERR-E03 - Invalid numeric format.
+2026-06-16 11:15:11 - WARNING - ERR-E02 - New index 200.00 is smaller than old index 9020.00.
+2026-06-16 11:21:21 - INFO - Device 'M03' updated successfully | old_index=9020.00 | new_index=9030.00 | consumption=10.00
+2026-06-16 11:21:25 - DEBUG - Người dùng chọn chức năng: 3
+2026-06-16 11:21:25 - DEBUG - Đang kiểm tra OVERLOAD cho 3 thiết bị
+2026-06-16 11:21:30 - DEBUG - Người dùng nhập mã thiết bị: M03
+2026-06-16 11:21:30 - WARNING - [Cảnh báo]: Thiết bị M03 đã ở trạng thái OVERLOAD
+2026-06-16 11:21:37 - DEBUG - Người dùng chọn chức năng: 3
+2026-06-16 11:21:37 - DEBUG - Đang kiểm tra OVERLOAD cho 3 thiết bị
+2026-06-16 11:21:39 - DEBUG - Người dùng nhập mã thiết bị: M02
+2026-06-16 11:21:39 - DEBUG - Thiết bị M02 tiêu thụ 3000 kWh
+2026-06-16 11:21:39 - INFO - [Thông tin]: Thiết bị M02 không vượt ngưỡng tiêu thụ an toàn
+2026-06-16 11:21:45 - DEBUG - Người dùng chọn chức năng: 4
+2026-06-16 11:22:02 - DEBUG - Người dùng chọn chức năng: 5
+2026-06-16 11:22:02 - INFO - [Thành công]: Người dùng đã thoát hệ thống
+2026-06-16 11:26:31 - INFO - [Thành công]: Hệ thống Smart Energy Monitor khởi động
+2026-06-16 11:26:33 - DEBUG - Người dùng chọn chức năng: 3
+2026-06-16 11:26:33 - DEBUG - Đang kiểm tra OVERLOAD cho 3 thiết bị
+2026-06-16 11:26:37 - DEBUG - Người dùng nhập mã thiết bị: M01
+2026-06-16 11:26:37 - DEBUG - Thiết bị M01 tiêu thụ 6000 kWh
+2026-06-16 11:26:37 - WARNING - [Cảnh báo]: Thiết bị M01 đã vượt ngưỡng tiêu thụ an toàn và được chuyển sang OVERLOAD
+2026-06-16 11:26:42 - DEBUG - Người dùng chọn chức năng: 1
+2026-06-16 11:26:42 - DEBUG - Đang hiển thị danh sách thiết bị
+2026-06-16 11:26:42 - INFO - [Thành công]: Đã hiển thị thành công danh sách thiết bị
+2026-06-16 11:27:03 - DEBUG - Người dùng chọn chức năng: 3
+2026-06-16 11:27:03 - DEBUG - Đang kiểm tra OVERLOAD cho 3 thiết bị
+2026-06-16 11:27:04 - DEBUG - Người dùng nhập mã thiết bị: M01
+2026-06-16 11:27:04 - WARNING - [Cảnh báo]: Thiết bị M01 đã ở trạng thái OVERLOAD
+2026-06-16 11:27:11 - DEBUG - Người dùng chọn chức năng: 3
+2026-06-16 11:27:11 - DEBUG - Đang kiểm tra OVERLOAD cho 3 thiết bị
+2026-06-16 11:27:13 - DEBUG - Người dùng nhập mã thiết bị: M02
+2026-06-16 11:27:13 - DEBUG - Thiết bị M02 tiêu thụ 3000 kWh
+2026-06-16 11:27:13 - INFO - [Thông tin]: Thiết bị M02 không vượt ngưỡng tiêu thụ an toàn
+2026-06-16 11:27:46 - DEBUG - Người dùng chọn chức năng: 4
+2026-06-16 11:28:22 - DEBUG - Người dùng chọn chức năng: 2
+2026-06-16 11:28:22 - INFO - Start updating electricity indices.
+2026-06-16 11:28:24 - INFO - Device 'M02' selected.
+2026-06-16 11:28:33 - INFO - Device 'M02' updated successfully | old_index=5000.00 | new_index=12000.00 | consumption=7000.00
+2026-06-16 11:28:36 - DEBUG - Người dùng chọn chức năng: 4
+2026-06-17 09:51:08 - INFO - [Th�nh c�ng]: H\u1ec7 th\u1ed1ng Smart Energy Monitor kh\u1edfi \u0111\u1ed9ng
+2026-06-17 09:51:11 - DEBUG - Ng\u01b0\u1eddi d�ng ch\u1ecdn ch\u1ee9c n\u0103ng: 1
+2026-06-17 09:51:11 - DEBUG - \u0110ang hi\u1ec3n th\u1ecb danh s�ch thi\u1ebft b\u1ecb
+2026-06-17 09:51:11 - INFO - [Th�nh c�ng]: \u0110� hi\u1ec3n th\u1ecb th�nh c�ng danh s�ch thi\u1ebft b\u1ecb
+2026-06-17 09:51:13 - DEBUG - Ng\u01b0\u1eddi d�ng ch\u1ecdn ch\u1ee9c n\u0103ng: 5
+2026-06-17 09:51:13 - INFO - [Th�nh c�ng]: Ng\u01b0\u1eddi d�ng \u0111� tho�t h\u1ec7 th\u1ed1ng
